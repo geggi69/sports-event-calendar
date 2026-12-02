@@ -51,18 +51,18 @@ SUMMARY:✅ 🏉🇪🇺 [Six Nations] England 47-24 Italy
 UID:sofascore-12173482
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nMatch: Sassuolo vs SSC Napoli\nhttps://www.sofascore.com/sassuolo-ssc-napoli/16285104
-DURATION:PT2H
-DTSTART:20261129T140000Z
-SUMMARY:⚽ [Serie A] Sassuolo vs SSC Napoli
-UID:sofascore-16285104
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nFinal score: 4-0\nhttps://www.sofascore.com/cremonese-napoli/13980105
 DURATION:PT2H
 DTSTART:20260424T184500Z
 SUMMARY:✅ ⚽ [Serie A] SSC Napoli 4-0 Cremonese
 UID:sofascore-13980105
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Competition: Serie A\nFinal score: 0-0\nhttps://www.sofascore.com/sassuolo-ssc-napoli/16285104
+DURATION:PT2H
+DTSTART:20261129T140000Z
+SUMMARY:✅ ⚽ [Serie A] Sassuolo 0-0 SSC Napoli
+UID:sofascore-16285104
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nFinal score: 99-81\nhttps://www.sofascore.com/guerri-napoli-basketball-umana-reyer-venezia/16722486
@@ -415,13 +415,6 @@ SUMMARY:✅ ⚽ [Serie A] SSC Napoli 1-0 Torino
 UID:sofascore-16285096
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Six Nations\nFinal score: 13-13\nhttps://www.sofascore.com/italy-france/11192899
-DURATION:PT2H
-DTSTART:20240225T150000Z
-SUMMARY:✅ 🏉🇪🇺 [Six Nations] France 13-13 Italy
-UID:sofascore-11192899
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nMatch: Virtus Bologna vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-virtus-bologna/16722633
 DURATION:PT2H
 DTSTART:20270411T170000Z
@@ -737,13 +730,6 @@ SUMMARY:🟠🏀 [Eurocup] Napoli Basket vs KK Budućnost VOLI
 UID:sofascore-16561725
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nFinal score: 1-0\nhttps://www.sofascore.com/napoli-milan/13981727
-DURATION:PT2H
-DTSTART:20260406T184500Z
-SUMMARY:✅ ⚽ [Serie A] SSC Napoli 1-0 AC Milan
-UID:sofascore-13981727
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: SSC Napoli vs Fiorentina\nhttps://www.sofascore.com/ssc-napoli-fiorentina/16285174
 DURATION:PT2H
 DTSTART:20270117T130000Z
@@ -947,10 +933,10 @@ SUMMARY:⚽ [Serie A] Torino vs SSC Napoli
 UID:sofascore-16285269
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Nations Championship\nMatch: Fiji vs Italy\nhttps://www.sofascore.com/fiji-italy/17610139
+DESCRIPTION:Competition: Nations Championship\nFinal score: 21-23\nhttps://www.sofascore.com/fiji-italy/17610139
 DURATION:PT2H
 DTSTART:20261127T164000Z
-SUMMARY:🏉 [Nations Championship] Fiji vs Italy
+SUMMARY:✅ 🏉 [Nations Championship] Fiji 21-23 Italy
 UID:sofascore-17610139
 END:VEVENT
 BEGIN:VEVENT
