@@ -128,10 +128,10 @@ SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 17-22 Ireland
 UID:sofascore-12173479
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nMatch: Napoli Basket vs Tezenis Verona\nhttps://www.sofascore.com/guerri-napoli-basketball-tezenis-verona/16722590
+DESCRIPTION:Competition: Lega A Basket\nFinal score: 93-90\nhttps://www.sofascore.com/guerri-napoli-basketball-tezenis-verona/16722590
 DURATION:PT2H
 DTSTART:20261206T110000Z
-SUMMARY:🏀 [Lega A Basket] Napoli Basket vs Tezenis Verona
+SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 93-90 Tezenis Verona
 UID:sofascore-16722590
 END:VEVENT
 BEGIN:VEVENT
@@ -520,13 +520,6 @@ SUMMARY:✅ 🏉 [Nations Championship] Italy 7-66 South Africa
 UID:sofascore-16098076
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nFinal score: 1-1\nhttps://www.sofascore.com/napoli-parma/13981740
-DURATION:PT2H
-DTSTART:20260412T130000Z
-SUMMARY:✅ ⚽ [Serie A] Parma 1-1 SSC Napoli
-UID:sofascore-13981740
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nFinal score: 91-80\nhttps://www.sofascore.com/gevi-napoli-basket-unahotels-reggio-emilia/14344079
 DURATION:PT2H
 DTSTART:20260503T150000Z
@@ -637,13 +630,6 @@ DURATION:PT2H
 DTSTART:20270124T130000Z
 SUMMARY:⚽ [Serie A] Como vs SSC Napoli
 UID:sofascore-16285182
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nFinal score: 104-75\nhttps://www.sofascore.com/gevi-napoli-basket-openjobmetis-varese/14343984
-DURATION:PT2H
-DTSTART:20260322T171500Z
-SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 104-75 Openjobmetis Varese
-UID:sofascore-14343984
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Club Friendly Games\nFinal score: 6-2\nhttps://www.sofascore.com/aris-thessaloniki-ssc-napoli/16641185
@@ -1073,10 +1059,10 @@ SUMMARY:✅ 🏀 [Lega A Basket] Givova Scafati 89-91 Napoli Basket
 UID:sofascore-16722492
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nMatch: SSC Napoli vs Lecce\nhttps://www.sofascore.com/ssc-napoli-lecce/16285115
+DESCRIPTION:Competition: Serie A\nFinal score: 0-1\nhttps://www.sofascore.com/ssc-napoli-lecce/16285115
 DURATION:PT2H
 DTSTART:20261205T194500Z
-SUMMARY:⚽ [Serie A] SSC Napoli vs Lecce
+SUMMARY:✅ ⚽ [Serie A] SSC Napoli 0-1 Lecce
 UID:sofascore-16285115
 END:VEVENT
 END:VCALENDAR
