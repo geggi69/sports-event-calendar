@@ -23,11 +23,11 @@ SUMMARY:⚽ [Serie A] AS Roma vs SSC Napoli
 UID:sofascore-16285237
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nFinal score: 0-2\nhttps://www.sofascore.com/napoli-lazio/13980101
+DESCRIPTION:Competition: Six Nations\nFinal score: 47-24\nhttps://www.sofascore.com/italy-england/12173482
 DURATION:PT2H
-DTSTART:20260418T160000Z
-SUMMARY:✅ ⚽ [Serie A] SSC Napoli 0-2 Lazio
-UID:sofascore-13980101
+DTSTART:20250309T150000Z
+SUMMARY:✅ 🏉🇪🇺 [Six Nations] England 47-24 Italy
+UID:sofascore-12173482
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: Cagliari vs SSC Napoli\nhttps://www.sofascore.com/cagliari-ssc-napoli/16283239
@@ -42,13 +42,6 @@ DURATION:PT2H
 DTSTART:20250223T150000Z
 SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 24-73 France
 UID:sofascore-12173483
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Six Nations\nFinal score: 47-24\nhttps://www.sofascore.com/italy-england/12173482
-DURATION:PT2H
-DTSTART:20250309T150000Z
-SUMMARY:✅ 🏉🇪🇺 [Six Nations] England 47-24 Italy
-UID:sofascore-12173482
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nFinal score: 4-0\nhttps://www.sofascore.com/cremonese-napoli/13980105
@@ -639,18 +632,18 @@ SUMMARY:✅ 📅 [Club Friendly Games] SSC Napoli 6-2 Aris Thessaloniki
 UID:sofascore-16641185
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: UEFA Champions League\nMatch: SSC Napoli vs Club Brugge KV\nhttps://www.sofascore.com/club-brugge-kv-ssc-napoli/16938986
-DURATION:PT2H
-DTSTART:20261208T200000Z
-SUMMARY:🌟⚽ [UEFA Champions League] SSC Napoli vs Club Brugge KV
-UID:sofascore-16938986
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: UEFA Champions League\nFinal score: 0-1\nhttps://www.sofascore.com/ssc-napoli-arsenal/16938985
 DURATION:PT2H
 DTSTART:20260909T190000Z
 SUMMARY:✅ 🌟⚽ [UEFA Champions League] SSC Napoli 0-1 Arsenal
 UID:sofascore-16938985
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Competition: UEFA Champions League\nFinal score: 4-3\nhttps://www.sofascore.com/ssc-napoli-bodoglimt/16938987
+DURATION:PT2H
+DTSTART:20261020T190000Z
+SUMMARY:✅ 🌟⚽ [UEFA Champions League] SSC Napoli 4-3 Bodø/Glimt
+UID:sofascore-16938987
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: UEFA Champions League\nMatch: SSC Napoli vs Viking FK\nhttps://www.sofascore.com/ssc-napoli-viking-fk/16938988
@@ -667,11 +660,11 @@ SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 88-71 Nutribullet Treviso Basket
 UID:sofascore-14343989
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: UEFA Champions League\nFinal score: 4-3\nhttps://www.sofascore.com/ssc-napoli-bodoglimt/16938987
+DESCRIPTION:Competition: UEFA Champions League\nFinal score: 2-1\nhttps://www.sofascore.com/club-brugge-kv-ssc-napoli/16938986
 DURATION:PT2H
-DTSTART:20261020T190000Z
-SUMMARY:✅ 🌟⚽ [UEFA Champions League] SSC Napoli 4-3 Bodø/Glimt
-UID:sofascore-16938987
+DTSTART:20261208T200000Z
+SUMMARY:✅ 🌟⚽ [UEFA Champions League] SSC Napoli 2-1 Club Brugge KV
+UID:sofascore-16938986
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Nations Championship\nFinal score: 27-10\nhttps://www.sofascore.com/japan-italy/16098052
@@ -709,10 +702,10 @@ SUMMARY:✅ 🌟⚽ [UEFA Champions League] FC Porto 4-1 SSC Napoli
 UID:sofascore-16938856
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Eurocup\nMatch: Napoli Basket vs KK Budućnost VOLI\nhttps://www.sofascore.com/guerri-napoli-basketball-kk-buducnost-voli/16561725
+DESCRIPTION:Competition: Eurocup\nFinal score: 103-85\nhttps://www.sofascore.com/guerri-napoli-basketball-kk-buducnost-voli/16561725
 DURATION:PT2H
 DTSTART:20261209T190000Z
-SUMMARY:🟠🏀 [Eurocup] Napoli Basket vs KK Budućnost VOLI
+SUMMARY:✅ 🟠🏀 [Eurocup] Napoli Basket 103-85 KK Budućnost VOLI
 UID:sofascore-16561725
 END:VEVENT
 BEGIN:VEVENT
@@ -1008,13 +1001,6 @@ DURATION:PT2H
 DTSTART:20261220T194500Z
 SUMMARY:⚽ [Serie A] Atalanta vs SSC Napoli
 UID:sofascore-16285127
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nFinal score: 88-81\nhttps://www.sofascore.com/gevi-napoli-basket-vanoli-basket-cremona/14343928
-DURATION:PT2H
-DTSTART:20260329T150000Z
-SUMMARY:✅ 🏀 [Lega A Basket] Vanoli Basket Cremona 88-81 Napoli Basket
-UID:sofascore-14343928
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nFinal score: 100-85\nhttps://www.sofascore.com/gevi-napoli-basket-germani-brescia/14343927
