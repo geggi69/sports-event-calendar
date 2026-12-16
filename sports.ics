@@ -44,18 +44,18 @@ SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 24-73 France
 UID:sofascore-12173483
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nFinal score: 4-0\nhttps://www.sofascore.com/cremonese-napoli/13980105
-DURATION:PT2H
-DTSTART:20260424T184500Z
-SUMMARY:✅ ⚽ [Serie A] SSC Napoli 4-0 Cremonese
-UID:sofascore-13980105
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nFinal score: 0-0\nhttps://www.sofascore.com/sassuolo-ssc-napoli/16285104
 DURATION:PT2H
 DTSTART:20261129T140000Z
 SUMMARY:✅ ⚽ [Serie A] Sassuolo 0-0 SSC Napoli
 UID:sofascore-16285104
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Competition: Six Nations\nFinal score: 22-15\nhttps://www.sofascore.com/wales-italy/12173487
+DURATION:PT2H
+DTSTART:20250208T141500Z
+SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 22-15 Wales
+UID:sofascore-12173487
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nFinal score: 99-81\nhttps://www.sofascore.com/guerri-napoli-basketball-umana-reyer-venezia/16722486
@@ -70,13 +70,6 @@ DURATION:PT2H
 DTSTART:20240309T141500Z
 SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 31-29 Scotland
 UID:sofascore-11192908
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Six Nations\nFinal score: 22-15\nhttps://www.sofascore.com/wales-italy/12173487
-DURATION:PT2H
-DTSTART:20250208T141500Z
-SUMMARY:✅ 🏉🇪🇺 [Six Nations] Italy 22-15 Wales
-UID:sofascore-12173487
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: SSC Napoli vs Parma\nhttps://www.sofascore.com/ssc-napoli-parma/16285222
@@ -149,16 +142,16 @@ SUMMARY:✅ 🟠🏀 [Eurocup] Napoli Basket 84-76 JL Bourg Basket
 UID:sofascore-16561593
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nMatch: BC Roma vs Napoli Basket\nhttps://www.sofascore.com/bc-roma-spqr-guerri-napoli-basketball/16722594
+DESCRIPTION:Competition: Lega A Basket\nFinal score: 69-79\nhttps://www.sofascore.com/bc-roma-spqr-guerri-napoli-basketball/16722594
 DURATION:PT2H
 DTSTART:20261212T193000Z
-SUMMARY:🏀 [Lega A Basket] BC Roma vs Napoli Basket
+SUMMARY:✅ 🏀 [Lega A Basket] BC Roma 69-79 Napoli Basket
 UID:sofascore-16722594
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nMatch: Napoli Basket vs Bertram Derthona Tortona\nhttps://www.sofascore.com/guerri-napoli-basketball-bertram-derthona-tortona/16722460
 DURATION:PT2H
-DTSTART:20270124T180000Z
+DTSTART:20270124T163000Z
 SUMMARY:🏀 [Lega A Basket] Napoli Basket vs Bertram Derthona Tortona
 UID:sofascore-16722460
 END:VEVENT
@@ -221,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nMatch: EA7 Emporio Armani Milano vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-ea7-emporio-armani-milano/16722445
 DURATION:PT2H
-DTSTART:20270117T180000Z
+DTSTART:20270117T183000Z
 SUMMARY:🏀 [Lega A Basket] EA7 Emporio Armani Milano vs Napoli Basket
 UID:sofascore-16722445
 END:VEVENT
@@ -270,7 +263,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nMatch: Nutribullet Treviso Basket vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-nutribullet-treviso-basket/16722436
 DURATION:PT2H
-DTSTART:20270110T180000Z
+DTSTART:20270110T160000Z
 SUMMARY:🏀 [Lega A Basket] Nutribullet Treviso Basket vs Napoli Basket
 UID:sofascore-16722436
 END:VEVENT
@@ -340,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nMatch: UNAhotels Reggio Emilia vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-unahotels-reggio-emilia/16722548
 DURATION:PT2H
-DTSTART:20270131T180000Z
+DTSTART:20270130T190000Z
 SUMMARY:🏀 [Lega A Basket] UNAhotels Reggio Emilia vs Napoli Basket
 UID:sofascore-16722548
 END:VEVENT
@@ -611,16 +604,16 @@ SUMMARY:✅ ⚽ [Serie A] Juventus 2-0 SSC Napoli
 UID:sofascore-16285067
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Eurocup\nMatch: Napoli Basket vs Śląsk Wrocław\nhttps://www.sofascore.com/guerri-napoli-basketball-slask-wroclaw/16561738
+DESCRIPTION:Competition: Eurocup\nFinal score: 77-75\nhttps://www.sofascore.com/guerri-napoli-basketball-slask-wroclaw/16561738
 DURATION:PT2H
 DTSTART:20261215T190000Z
-SUMMARY:🟠🏀 [Eurocup] Napoli Basket vs Śląsk Wrocław
+SUMMARY:✅ 🟠🏀 [Eurocup] Napoli Basket 77-75 Śląsk Wrocław
 UID:sofascore-16561738
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: Como vs SSC Napoli\nhttps://www.sofascore.com/ssc-napoli-como/16285182
 DURATION:PT2H
-DTSTART:20270124T130000Z
+DTSTART:20270124T140000Z
 SUMMARY:⚽ [Serie A] Como vs SSC Napoli
 UID:sofascore-16285182
 END:VEVENT
@@ -651,13 +644,6 @@ DURATION:PT2H
 DTSTART:20270127T200000Z
 SUMMARY:🌟⚽ [UEFA Champions League] SSC Napoli vs Viking FK
 UID:sofascore-16938988
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nFinal score: 88-71\nhttps://www.sofascore.com/gevi-napoli-basket-nutribullet-treviso-basket/14343989
-DURATION:PT2H
-DTSTART:20260412T163000Z
-SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 88-71 Nutribullet Treviso Basket
-UID:sofascore-14343989
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: UEFA Champions League\nFinal score: 2-1\nhttps://www.sofascore.com/club-brugge-kv-ssc-napoli/16938986
@@ -711,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: SSC Napoli vs Fiorentina\nhttps://www.sofascore.com/ssc-napoli-fiorentina/16285174
 DURATION:PT2H
-DTSTART:20270117T130000Z
+DTSTART:20270116T194500Z
 SUMMARY:⚽ [Serie A] SSC Napoli vs Fiorentina
 UID:sofascore-16285174
 END:VEVENT
@@ -989,10 +975,10 @@ SUMMARY:✅ 🌟⚽ [UEFA Champions League] Villarreal 3-1 SSC Napoli
 UID:sofascore-16938924
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nMatch: SSC Napoli vs AC Milan\nhttps://www.sofascore.com/ssc-napoli-ac-milan/16285126
+DESCRIPTION:Competition: Serie A\nFinal score: 1-1\nhttps://www.sofascore.com/ssc-napoli-ac-milan/16285126
 DURATION:PT2H
 DTSTART:20261213T194500Z
-SUMMARY:⚽ [Serie A] SSC Napoli vs AC Milan
+SUMMARY:✅ ⚽ [Serie A] SSC Napoli 1-1 AC Milan
 UID:sofascore-16285126
 END:VEVENT
 BEGIN:VEVENT
@@ -1001,13 +987,6 @@ DURATION:PT2H
 DTSTART:20261220T194500Z
 SUMMARY:⚽ [Serie A] Atalanta vs SSC Napoli
 UID:sofascore-16285127
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nFinal score: 100-85\nhttps://www.sofascore.com/gevi-napoli-basket-germani-brescia/14343927
-DURATION:PT2H
-DTSTART:20260404T161500Z
-SUMMARY:✅ 🏀 [Lega A Basket] Leonessa Brescia 100-85 Napoli Basket
-UID:sofascore-14343927
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Int. Friendly Games\nFinal score: 33-25\nhttps://www.sofascore.com/italy-samoa/12428128
