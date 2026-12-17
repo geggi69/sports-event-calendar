@@ -163,10 +163,10 @@ SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 99-93 UNAhotels Reggio Emilia
 UID:sofascore-16722466
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Coppa Italia\nMatch: SSC Napoli vs Fiorentina\nhttps://www.sofascore.com/ssc-napoli-fiorentina/17107333
+DESCRIPTION:Competition: Coppa Italia\nFinal score: 1-1\nhttps://www.sofascore.com/ssc-napoli-fiorentina/17107333
 DURATION:PT2H
 DTSTART:20261216T200000Z
-SUMMARY:📅 [Coppa Italia] SSC Napoli vs Fiorentina
+SUMMARY:✅ 📅 [Coppa Italia] SSC Napoli 1-1 Fiorentina
 UID:sofascore-17107333
 END:VEVENT
 BEGIN:VEVENT
@@ -408,11 +408,11 @@ SUMMARY:🏀 [Lega A Basket] Virtus Bologna vs Napoli Basket
 UID:sofascore-16722633
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Serie A\nFinal score: 0-0\nhttps://www.sofascore.com/napoli-como/13980081
+DESCRIPTION:Competition: Int. Friendly Games\nFinal score: 42-24\nhttps://www.sofascore.com/italy-south-africa/14076881
 DURATION:PT2H
-DTSTART:20260502T160000Z
-SUMMARY:✅ ⚽ [Serie A] Como 0-0 SSC Napoli
-UID:sofascore-13980081
+DTSTART:20250705T151000Z
+SUMMARY:✅ 🏉 [Int. Friendly Games] South Africa 42-24 Italy
+UID:sofascore-14076881
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Lega A Basket\nFinal score: 90-89\nhttps://www.sofascore.com/guerri-napoli-basketball-pallacanestro-trieste/16722501
@@ -469,13 +469,6 @@ DURATION:PT2H
 DTSTART:20260511T184500Z
 SUMMARY:✅ ⚽ [Serie A] SSC Napoli 2-3 Bologna
 UID:sofascore-13980089
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Int. Friendly Games\nFinal score: 42-24\nhttps://www.sofascore.com/italy-south-africa/14076881
-DURATION:PT2H
-DTSTART:20250705T151000Z
-SUMMARY:✅ 🏉 [Int. Friendly Games] South Africa 42-24 Italy
-UID:sofascore-14076881
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Eurocup\nMatch: Tofaş Bursa vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-tofas-bursa/16561754
