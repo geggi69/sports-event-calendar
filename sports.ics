@@ -464,10 +464,10 @@ SUMMARY:✅ 🏀 [Lega A Basket] Dolomiti Energia Trento 100-86 Napoli Basket
 UID:sofascore-16722507
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Competition: Eurocup\nMatch: Tofaş Bursa vs Napoli Basket\nhttps://www.sofascore.com/guerri-napoli-basketball-tofas-bursa/16561754
+DESCRIPTION:Competition: Eurocup\nFinal score: 92-87\nhttps://www.sofascore.com/guerri-napoli-basketball-tofas-bursa/16561754
 DURATION:PT2H
 DTSTART:20261223T170000Z
-SUMMARY:🟠🏀 [Eurocup] Tofaş Bursa vs Napoli Basket
+SUMMARY:✅ 🟠🏀 [Eurocup] Tofaş Bursa 92-87 Napoli Basket
 UID:sofascore-16561754
 END:VEVENT
 BEGIN:VEVENT
@@ -917,13 +917,6 @@ DURATION:PT2H
 DTSTART:20260314T164000Z
 SUMMARY:✅ 🏉🇪🇺 [Six Nations] Wales 31-17 Italy
 UID:sofascore-15106006
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Competition: Lega A Basket\nFinal score: 84-74\nhttps://www.sofascore.com/gevi-napoli-basket-dolomiti-energia-trento/14344009
-DURATION:PT2H
-DTSTART:20260425T173000Z
-SUMMARY:✅ 🏀 [Lega A Basket] Napoli Basket 84-74 Dolomiti Energia Trento
-UID:sofascore-14344009
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Serie A\nMatch: Lecce vs SSC Napoli\nhttps://www.sofascore.com/ssc-napoli-lecce/16283257
